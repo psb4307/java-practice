@@ -1,0 +1,36 @@
+package com.ohgiraffers.section01.conditional;
+
+import java.util.Scanner;
+
+public class B_ifelse {
+    /* if - else 확인*/
+    public void testSimpleIfElseStatement() {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("정수 하나 입력 : ");
+        int input = sc.nextInt();
+
+        if (input % 2 == 0) {
+            System.out.println("짝수입니다");
+        } else {
+            System.out.println("홀수입니당");
+        }
+        System.out.println("종료합니다");
+    }
+
+    public void testNestedIfElseStatement() {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("정수 하나 입력 : ");
+        int input = sc.nextInt();
+        if (input % 2 == 0) {
+            if (input == 0) {// 조건식이 true 인 경우
+                System.out.println("0입니다");
+            } else {             // 조건식이 false 인 경우
+                System.out.println("짝수입니당");
+            }
+            }else{
+                System.out.println("홀수");
+
+                System.out.println("종료합니다");
+            }
+        }
+    }
